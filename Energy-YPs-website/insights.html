@@ -37,6 +37,16 @@
       .insight-entry { padding: 18px; }
     }
     #energy-insights-2 .article-figure figcaption { margin-bottom: 12px; }
+
+    /* Split the first article banner into a disclosure area and a separate PDF download. */
+    .insight-download-wrap { position: relative; margin-top: 16px; }
+    .insight-download-wrap > .insight-entry > summary { margin-right: 210px; }
+    .insight-summary-download { position: absolute; top: 26px; right: 26px; display: inline-flex; align-items: center; justify-content: center; min-height: 34px; text-align: center; color: var(--green); font-size: 15px; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+    .insight-summary-download:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    @media (max-width: 760px) {
+      .insight-download-wrap > .insight-entry > summary { margin-right: 118px; font-size: 17px; }
+      .insight-summary-download { top: 19px; right: 18px; max-width: 112px; line-height: 1.25; font-size: 12px; }
+    }
   </style>
 </head>
 <body class="detail-page">
@@ -245,7 +255,8 @@
       </aside>
     </article>
   </details>
-<details class="card insight-entry">
+<div class="insight-download-wrap">
+  <details class="card insight-entry" id="energy-insights-1">
     <summary>Energy insights #1</summary>
     <article class="eyp-article">
   <div class="tag">Energy YPs Insights</div>
@@ -312,8 +323,8 @@
   </aside>
 </article>
   </details>
-
-  
+  <a class="insight-summary-download" href="energy-insights-1-summarized.pdf" download="Energy-Insights-1-Summarized.pdf" aria-label="Download Energy Insights #1 summarized PDF">Insights - Summarized</a>
+</div>
 </main>
 <footer class="foot"><div class="inner"><strong>Energy Young Professionals – Amsterdam</strong><span>© <span id="year">2026</span> Energy YPs – <a href="index.html#home">Back to top ↑</a></span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 <script>
