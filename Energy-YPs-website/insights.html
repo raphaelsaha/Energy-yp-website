@@ -38,10 +38,10 @@
     }
     #energy-insights-2 .article-figure figcaption { margin-bottom: 12px; }
 
-    /* Split the first article banner into a disclosure area and a separate PDF download. */
+    /* Separate PDF download controls for Insights summary banners. */
     .insight-download-wrap { position: relative; margin-top: 16px; }
-    .insight-download-wrap > .insight-entry > summary { margin-right: 210px; }
-    .insight-summary-download { position: absolute; top: 26px; right: 26px; display: inline-flex; align-items: center; justify-content: center; min-height: 34px; text-align: center; color: var(--green); font-size: 15px; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+    .insight-download-wrap > .insight-entry > summary { margin-right: 260px; }
+    .insight-summary-download { position: absolute; top: 26px; right: 26px; max-width: 250px; display: inline-flex; align-items: center; justify-content: center; min-height: 34px; text-align: center; color: var(--green); font-size: 15px; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
     .insight-summary-download:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
     @media (max-width: 760px) {
       .insight-download-wrap > .insight-entry > summary { margin-right: 118px; font-size: 17px; }
@@ -156,7 +156,8 @@
 <aside class="article-cta" aria-label="Join the conversation"><h3>Join the conversation</h3>
 <p>You want to join the conversation? Energy Young Professionals (EYP) brings together young professionals across energy, sustainability and mobility to exchange perspectives on the energy transition.</p>
 <a class="button" href="https://energyyoungprofessionals.org/events">Join the conversation</a></aside>
-</article></details><details class="card insight-entry" id="energy-insights-2">
+</article></details><div class="insight-download-wrap">
+  <details class="card insight-entry" id="energy-insights-2">
     <summary>Energy insights #2</summary>
     <article class="eyp-article">
       <div class="tag">Energy YPs Insights</div>
@@ -255,6 +256,8 @@
       </aside>
     </article>
   </details>
+  <a class="insight-summary-download" href="energy-insights-2-summarized.pdf" download="Energy-Insights-2-Summarized.pdf" aria-label="Download Energy Insights #2 summarized PDF">Energy Insights #2 - Summarized</a>
+</div>
 <div class="insight-download-wrap">
   <details class="card insight-entry" id="energy-insights-1">
     <summary>Energy insights #1</summary>
