@@ -49,3 +49,17 @@ body#home{scroll-margin-top:0}
 .eyp-article .article-figure{margin:42px 0 48px;padding:0}
 .eyp-article .article-figure img{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;border-radius:8px}
 @media(max-width:760px){.eyp-article .article-figure{margin:30px 0 36px}}
+
+/* Alternative €10 membership payment methods. */
+.events-intro{grid-template-columns:minmax(0,1fr) min(44%,440px)}
+.membership-payment-options{width:100%;max-width:440px}
+.membership-payment-title{margin:0 0 12px;color:var(--ink);font-size:16px;font-weight:700;line-height:1.4}
+.membership-payment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.membership-payment-option{text-decoration:none;min-width:0}
+.membership-payment-option img{border-radius:8px}
+.membership-payment-action{display:block;color:var(--green);font-size:14px;font-weight:750;line-height:1.4;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
+.membership-payment-option:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:8px}
+.membership-payment-note{margin:12px 0 0;line-height:1.45}
+.detail-page .membership-payment-options{margin:20px 0 0}
+.detail-page .membership-payment-title{color:var(--ink)}
+@media(max-width:760px){.events-intro{grid-template-columns:1fr}.membership-payment-options{max-width:440px;justify-self:center}.membership-payment-grid{gap:10px}}
